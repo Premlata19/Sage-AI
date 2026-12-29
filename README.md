@@ -2,6 +2,10 @@
 
 Sage AI is an AI-powered chatbot application inspired by ChatGPT. It allows users to interact with an AI model, have conversations, and access previous chat threads through a clean and responsive interface.
 
+## 📸 Screenshots
+
+![Sage AI Chat Interface](screenshots/sage-ai-home.webp)
+
 ## ✨ Features
 
 - AI-powered conversations using Google Gemini API.
